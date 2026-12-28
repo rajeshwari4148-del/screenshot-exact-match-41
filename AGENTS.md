@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the dashboard in TanStack Start with client-safe Open-Meteo helpers in `src/lib/weather.ts`; centralized endpoints, schema validation, and shared weather-code mapping keep live searches consistent.
+- The initial weather read uses a route loader and TanStack Query; restore browser-only city preferences after hydration to avoid SSR storage access.
